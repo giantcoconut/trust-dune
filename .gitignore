@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Generated exports and smoke-test data
+data/
+data-*/
+*.csv
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Logs and local caches
+*.log
+npm-debug.log*
+.cache/
+.tmp/
+tmp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

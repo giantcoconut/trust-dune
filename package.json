@@ -1,0 +1,12 @@
+{
+  "name": "trust-token-dune-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export:intuition": "node ./scripts/export-intuition-token-state.mjs",
+    "check": "node --check ./scripts/export-intuition-token-state.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.31.0"
+  }
+}
